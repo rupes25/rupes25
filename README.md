@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rupesh Kumar</h1>
 
 <h3 align="center">
-  Full-Stack Developer | Java • Spring Boot • Angular
+  Full-Stack Developer | MERN STACK
 </h3>
 
 <p align="center">
